@@ -1,4 +1,4 @@
-### Welcome to the jsVoronoiPCB wiki!
+# Welcome to the jsVoronoiPCB wiki!
 
 ## Example input:
 
